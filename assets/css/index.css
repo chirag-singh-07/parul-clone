@@ -1,0 +1,181 @@
+:root {
+  -webkit-locale: "en";
+  box-sizing: border-box;
+  scroll-behavior: auto !important;
+  --noti-icon-bg: #d9d9d9;
+  --noti-text-clr: #5a5a5a;
+  --noti-desc-clr: #a5a5a5;
+  --active-tab-bor-clr: #4472c4;
+  --active-tab-clr: #032262;
+  --scroll-bar-color: #828282;
+  --scroll-bar-bg-color: #dcdcdc;
+  --mod-pagination-border-radius: 8px;
+  --bs-blue: #0d6efd;
+  --bs-indigo: #6610f2;
+  --bs-purple: #6f42c1;
+  --bs-pink: #d63384;
+  --bs-red: #dc3545;
+  --bs-orange: #fd7e14;
+  --bs-yellow: #ffc107;
+  --bs-green: #198754;
+  --bs-teal: #20c997;
+  --bs-cyan: #0dcaf0;
+  --bs-white: #fff;
+  --bs-gray: #6c757d;
+  --bs-gray-dark: #343a40;
+  --bs-gray-100: #f8f9fa;
+  --bs-gray-200: #e9ecef;
+  --bs-gray-300: #dee2e6;
+  --bs-gray-400: #ced4da;
+  --bs-gray-500: #adb5bd;
+  --bs-gray-600: #6c757d;
+  --bs-gray-700: #495057;
+  --bs-gray-800: #343a40;
+  --bs-gray-900: #212529;
+  --bs-primary: #0d6efd;
+  --bs-secondary: #6c757d;
+  --bs-success: #198754;
+  --bs-info: #0dcaf0;
+  --bs-warning: #ffc107;
+  --bs-danger: #dc3545;
+  --bs-light: #f8f9fa;
+  --bs-dark: #212529;
+  --bs-primary-rgb: 13, 110, 253;
+  --bs-secondary-rgb: 108, 117, 125;
+  --bs-success-rgb: 25, 135, 84;
+  --bs-info-rgb: 13, 202, 240;
+  --bs-warning-rgb: 255, 193, 7;
+  --bs-danger-rgb: 220, 53, 69;
+  --bs-light-rgb: 248, 249, 250;
+  --bs-dark-rgb: 33, 37, 41;
+  --bs-white-rgb: 255, 255, 255;
+  --bs-black-rgb: 0, 0, 0;
+  --bs-body-color-rgb: 33, 37, 41;
+  --bs-body-bg-rgb: 255, 255, 255;
+  --bs-font-sans-serif: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", "Liberation Sans", sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+  --bs-font-monospace: SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+  --bs-gradient: linear-gradient(180deg, hsla(0, 0%, 100%, 0.15), hsla(0, 0%, 100%, 0));
+  --bs-body-font-family: var(--bs-font-sans-serif);
+  --bs-body-font-size: 1rem;
+  --bs-body-font-weight: 400;
+  --bs-body-line-height: 1.5;
+  --bs-body-color: #212529;
+  --bs-body-bg: #fff;
+}
+html {
+  height: 100%;
+}
+body {
+  font-family: "Inter", sans-serif;
+  background-color: #f4f5f7;
+}
+.navbar {
+  background-color: #1e3a8a;
+  color: white !important;
+}
+.navbar .nav-link,
+.navbar-brand,
+.header-title-adj-2 {
+  color: white !important;
+}
+.sticky-top {
+  position: sticky;
+  top: 0;
+  z-index: 1020;
+  background-color: #fff;
+}
+/*
+    Circular
+    Search
+    &
+    Title
+    */
+.css-1ivaahs {
+  border: 1px solid #ddd;
+  border-radius: 50px !important;
+  /*
+    Circular
+    pill
+    shape
+    */
+  background: #fff;
+  padding-left: 10px;
+}
+.css-151upcr {
+  border: none;
+  background: transparent;
+}
+.css-dg0s0b {
+  border: none;
+  outline: none;
+}
+/*
+    Card
+    Styling
+    */
+.widgetListNameWithImageCard li,
+.widgetListNameWithImageStyle1Card li {
+  list-style: none;
+  display: inline-block;
+  margin: 10px;
+  vertical-align: top;
+  text-align: center;
+}
+.widgetListNameWithImageCard ul,
+.widgetListNameWithImageStyle1Card ul {
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+.widgetListNameWithImageCard a,
+.widgetListNameWithImageStyle1Card a {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 120px;
+  padding: 10px;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  text-decoration: none;
+  color: #333;
+  transition: transform 0.2s;
+}
+.widgetListNameWithImageCard a:hover,
+.widgetListNameWithImageStyle1Card a:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+}
+.css-o1iu6e {
+  max-width: 60px;
+  max-height: 60px;
+  margin-bottom: 10px;
+}
+.widgetNwlCardTitle,
+.widgetNwlStyle1CardTitle {
+  font-size: 13px;
+  font-weight: 500;
+  line-height: 1.4;
+}
+/*
+    Secondary
+    Nav
+    Styling
+    */
+.secondary-nav {
+  background-color: #1e3a8a;
+  padding: 10px 0;
+}
+.secondary-nav a {
+  color: #fff;
+  text-decoration: none;
+  margin: 0 15px;
+  font-weight: 500;
+  font-size: 14px;
+}
+.secondary-nav a:hover {
+  text-decoration: underline;
+}
