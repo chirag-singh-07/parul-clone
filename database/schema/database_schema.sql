@@ -12,7 +12,7 @@ SET time_zone = "+05:30";
 --
 
 CREATE TABLE `users` (
-  `id` int(11) NOT NULL,
+  `id` int(11) NOT NULL AUTO_INCREMENT,
   `full_name` varchar(100) NOT NULL,
   `email` varchar(100) NOT NULL,
   `password_hash` varchar(255) NOT NULL,
@@ -24,18 +24,11 @@ CREATE TABLE `users` (
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
 
 --
--- Dumping data for table `users` (Default Admin: admin@parul.ac.in / admin123)
---
-
-
--- --------------------------------------------------------
-
---
 -- Table structure for table `categories`
 --
 
 CREATE TABLE `categories` (
-  `id` int(11) NOT NULL,
+  `id` int(11) NOT NULL AUTO_INCREMENT,
   `name` varchar(50) NOT NULL,
   `description` text DEFAULT NULL,
   `created_at` timestamp NOT NULL DEFAULT current_timestamp()
@@ -60,7 +53,7 @@ INSERT INTO `categories` (`name`, `description`) VALUES
 --
 
 CREATE TABLE `authors` (
-  `id` int(11) NOT NULL,
+  `id` int(11) NOT NULL AUTO_INCREMENT,
   `name` varchar(100) NOT NULL,
   `bio` text DEFAULT NULL,
   `created_at` timestamp NOT NULL DEFAULT current_timestamp()
@@ -73,7 +66,7 @@ CREATE TABLE `authors` (
 --
 
 CREATE TABLE `books` (
-  `id` int(11) NOT NULL,
+  `id` int(11) NOT NULL AUTO_INCREMENT,
   `title` varchar(255) NOT NULL,
   `author_name` varchar(100) NOT NULL, -- Storing name directly for simplicity, or use author_id if normalized
   `category_id` int(11) NOT NULL,
@@ -95,7 +88,7 @@ CREATE TABLE `books` (
 --
 
 CREATE TABLE `reading_history` (
-  `id` int(11) NOT NULL,
+  `id` int(11) NOT NULL AUTO_INCREMENT,
   `user_id` int(11) NOT NULL,
   `book_id` int(11) NOT NULL,
   `last_read_at` timestamp NOT NULL DEFAULT current_timestamp(),
@@ -109,7 +102,7 @@ CREATE TABLE `reading_history` (
 --
 
 CREATE TABLE `favorites` (
-  `id` int(11) NOT NULL,
+  `id` int(11) NOT NULL AUTO_INCREMENT,
   `user_id` int(11) NOT NULL,
   `book_id` int(11) NOT NULL,
   `created_at` timestamp NOT NULL DEFAULT current_timestamp()
